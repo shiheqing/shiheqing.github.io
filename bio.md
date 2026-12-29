@@ -14,7 +14,7 @@ permalink: /bio/
 <br><br><br>
 Hi &#128075;  Welcome to my page! 
 
-I'm a post-doctoral research fellow at [Nanyang Business School](https://www.ntu.edu.sg/business) & [GIFTS](https://www.ntu.edu.sg/gifts), [Nanyang Technological University](https://www.ntu.edu.sg). I'm also a member of Digital Economy & Financial Technology (DEFT) and Investment Intelligence & Innovation (I^3) lab.
+I'm a post-doctoral research fellow at [Nanyang Business School](https://www.ntu.edu.sg/business) & [GIFTS](https://www.ntu.edu.sg/gifts), [Nanyang Technological University](https://www.ntu.edu.sg). I'm also a member of Digital Economy & Financial Technology (DEFT) and Investment Intelligence & Innovation (I<sup>3</sup>) lab.
 
 My research interests cover:
 * Derivatives
@@ -22,4 +22,4 @@ My research interests cover:
 * Financial Econometrics
 * AI & ML for Finance
 
-Recently, I particularly focus on foundation models for finance & economics, with interpretability and domain knowledge, supporting instant, interpretable & improved forecasts and decision making.
+Recently, I particularly focus on foundation models for finance & economics, with interpretability and domain knowledge, supporting instant, interpretable & improved forecasts and decision-making.
