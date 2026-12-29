@@ -20,6 +20,6 @@ My research interests cover:
 * Derivatives
 * Asset Pricing
 * Financial Econometrics
-* AI & ML for Finance
+* AI & ML for Finance & Economics
 
 Recently, I particularly focus on foundation models for finance & economics, with interpretability and domain knowledge, supporting instant, interpretable & improved forecasts and decision-making.
